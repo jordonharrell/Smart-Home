@@ -1,0 +1,4 @@
+# Lets Home Assistant add this repository as an add-on source.
+name: Hearth
+url: https://github.com/jordonharrell/Smart-Home
+maintainer: Jordon Harrell

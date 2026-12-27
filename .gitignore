@@ -1,0 +1,7 @@
+node_modules/
+hearth/web/dist/
+hearth/data/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store

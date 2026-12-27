@@ -1,0 +1,18 @@
+# Runs Hearth next to an existing Home Assistant.
+#   docker compose up -d --build
+# Then open http://<this-computer>:8080
+services:
+  hearth:
+    build: ./hearth
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - hearth-data:/data
+    environment:
+      # Your local time zone, used for routine schedules when running the demo home.
+      # (When connected, Hearth uses Home Assistant's time zone.)
+      TZ: America/Chicago
+
+volumes:
+  hearth-data:
